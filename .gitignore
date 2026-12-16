@@ -1,0 +1,20 @@
+# Configuração local
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Ambientes virtuais e cache do Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Checkpoints do Jupyter
+.ipynb_checkpoints/
+
+# Dados baixados ou gerados localmente
+/data/*
+!/data/README.md
+!/data/.gitkeep
